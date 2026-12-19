@@ -1,0 +1,8 @@
+bin/
+*.pdb
+*.user
+phone-settings.txt
+phonelink-history.txt
+phone-ip.txt
+Thumbs.db
+desktop.ini
